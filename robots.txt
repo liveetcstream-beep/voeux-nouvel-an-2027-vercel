@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voeux-nouvel-an-2027.vercel.app/sitemap.xml
